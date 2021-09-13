@@ -1,4 +1,4 @@
-Callbacks are Lua functions that you can register to be called upon a specific event. To register a callback see the [gsf.register_callback](Scripting-API-(gsf)#gsfregister_callbackid-callback) API
+Callbacks are Lua functions that you can register to be called upon a specific event. To register a callback see the [gsf.register_callback](4.)-Scripting-API-(gsf)#gsfregister_callbackid-callback) API
 
 # on_imgui_draw
 Callback used for calling ImGUI API and ImGUI rendering.
