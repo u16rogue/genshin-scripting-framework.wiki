@@ -3,7 +3,7 @@
 * *(optional)* Bypass for mhyprot2
 
 # Injecting
-General usage of GSF is by injecting `gsf-client.dll` to `GenshinImpact.exe`. Upon successful injection a top menu bar should appear ingame where you can access GSF's features.
+General usage of GSF is by injecting `gsf-client.dll` to `GenshinImpact.exe`.
 
 You can also use `gsf-launcher` to load GSF to Genshin Impact. if you are using this method make sure that the game is currently not running and to execute the launcher with administrator privilege.
 
