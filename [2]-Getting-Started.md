@@ -16,7 +16,7 @@ This requires [Git](https://git-scm.com/). If you don't have Git yet you can [do
 * If you only want to compile and use GSF:
 
     ```sh
-    git clone --depth 1 https://github.com/u16rogue/genshin-scripting-framework.git
+    git clone --depth 1 --branch master https://github.com/u16rogue/genshin-scripting-framework.git
     ```
 
 # Projects
