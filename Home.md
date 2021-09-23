@@ -19,3 +19,6 @@ Provides a scripting framework and API for the game [Genshin Impact](https://gen
 
 ## License
 [GNU General Public License 3.0](https://www.gnu.org/licenses/gpl-3.0.en.html)
+
+## Scripts
+* [FPS Unlock](https://gist.github.com/u16rogue/c7a837c464ea9dee59ef7364424443cd)
