@@ -69,3 +69,19 @@ end
 * Function signature arguments
 * Remarks
     * GSF will use the script's configured name as a tab title.
+
+# on_key
+Callback used when a key is pressed (down) or released (up).
+* ID: `on_key`
+* Function signature
+```lua
+function foo(is_down, key)
+    return <handled>
+end
+```
+* Function signature arguments
+    * is_down - [bool] Set to `true` if the key is pressed/held (down), otherwise `false` when releasing the key (up).
+    * key - [int] The virtual key code of the key. For reference see [Virtual-Key Codes](https://docs.microsoft.com/en-us/windows/win32/inputdev/virtual-key-codes)
+* Return
+    * handled - [bool] Returning `true` will prevent the window procedure from receiving the key, essentially returning `TRUE` and turning the key event as "handled", otherwise return `false` to let the main window procedure receive the key event.
+* Remarks
