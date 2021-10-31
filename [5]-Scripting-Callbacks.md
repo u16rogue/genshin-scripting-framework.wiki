@@ -4,7 +4,7 @@ Callbacks are Lua functions that you can register to be called upon a specific e
 
 * `Returnable` - Returnable callbacks allows you to **optionally** return a value. By returning a value the callback event will use the value returned from your callback and cancel the event. By returning nothing the event will continue to be dispatched to the rest of the callbacks.
 
-# on_entity_speed
+# on_animator_speed
 Callback for modifying entity *animation* speed.
 * ID: `on_entity_speed`
 * Function signature
