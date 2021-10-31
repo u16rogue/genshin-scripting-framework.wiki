@@ -2,6 +2,8 @@ Callbacks are Lua functions that you can register to be called upon a specific e
 
 * `Cancelable` - Cancelable callbacks allows you to **optionally** return a boolean value. By returning `true` the callback event is canceled and the entire event is prevented from occurring (this includes other scripts after the current instance and the original event source internally) otherwise, returning `false` will let the event continue. By not returning anything the default behavior is similar to returning `false`.
 
+* `Returnable` - Returnable callbacks allows you to **optionally** return a value. By returning a value the callback event will use the value returned from your callback and cancel the event. By returning nothing the event will continue to be dispatched to the rest of the callbacks.
+
 # on_imgui_draw
 Callback used for calling ImGUI API and ImGUI rendering.
 * ID: `on_imgui_draw`
