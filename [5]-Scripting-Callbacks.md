@@ -4,6 +4,24 @@ Callbacks are Lua functions that you can register to be called upon a specific e
 
 * `Returnable` - Returnable callbacks allows you to **optionally** return a value. By returning a value the callback event will use the value returned from your callback and cancel the event. By returning nothing the event will continue to be dispatched to the rest of the callbacks.
 
+# on_entity_speed
+Callback for modifying entity *animation* speed.
+* ID: `on_entity_speed`
+* Function signature
+```lua
+function on_entity_speed(animator, speed)
+    return <override_speed> -- optional
+end
+```
+* Function signature arguments
+    * animator - [UnityEngine.Animator] Animator object of the entity.
+    * speed - [float] The current speed of the entity.
+* Return
+    * override_speed - **OPTIONAL** [float] Overrides the current speed value.
+* Remarks
+    * **Returnable**
+    * animator derives from `UnityEngine.Object`.
+
 # on_imgui_draw
 Callback used for calling ImGUI API and ImGUI rendering.
 * ID: `on_imgui_draw`
@@ -29,7 +47,7 @@ end
     * VertexCount - [int] *See callback function*
     * StartVertexLocation - [int] *See callback function*
 * Remarks
-    * Cancelable
+    * **Cancelable**
 
 # dx_drawindexed
 Callback function for `ID3D11DeviceContext::DrawIndexed`
@@ -45,6 +63,7 @@ end
     * StartIndexLocation - [int] *See callback function*
     * BaseVertexLocation - [int] *See callback function*
 * Remarks
+    * **Cancelable**
 
 # on_unload
 Callback used when the script is unloading.
@@ -84,4 +103,4 @@ end
     * is_down - [bool] Set to `true` if the key is pressed/held (down), otherwise `false` when releasing the key (up).
     * key - [int] The virtual key code of the key. For reference see [Virtual-Key Codes](https://docs.microsoft.com/en-us/windows/win32/inputdev/virtual-key-codes)
 * Remarks
-    * Cancelable
+    * **Cancelable**
