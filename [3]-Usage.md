@@ -17,3 +17,9 @@ Lua Scripts can be loaded through the Scripts tab which can be accessed by openi
 
 # Unloading / Shutting down GSF
 You can either use the <kbd>DELETE</kbd> key or through the `Shutdown` option.
+
+# OBS
+By default, GSF renders past OBS causing elements of GSF to not appear in OBS. (More commonly referred to as Anti-OBS).
+
+**KNOWN ISSUES:** When enabling the option to record third party plugins (in OBS), this causes instability and may cause a crash. If you want to record with OBS and have GSF in it prefer using screen/window capture instead.
+![](https://raw.githubusercontent.com/wiki/u16rogue/genshin-scripting-framework/obs.png)
