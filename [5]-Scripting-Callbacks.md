@@ -6,10 +6,10 @@ Callbacks are Lua functions that you can register to be called upon a specific e
 
 # on_animator_speed
 Callback for modifying entity *animation* speed.
-* ID: `on_entity_speed`
+* ID: `on_animator_speed`
 * Function signature
 ```lua
-function on_entity_speed(animator, speed)
+function on_animator_speed(animator, speed)
     return <override_speed> -- optional
 end
 ```
